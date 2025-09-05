@@ -1,0 +1,34 @@
+﻿@page
+@model MVVC_ProjetoFinal.Pages.Smartphones.DeleteModel
+@{
+    ViewData["Title"] = "Eliminar um Smartphone";
+}
+
+<div class="container mt-4">
+    <h2>Eliminar o Smartphone</h2>
+    <div class="alert alert-danger">
+        Deseja eliminar este smartphone?
+    </div>
+    <dl class="row">
+        <dt class="col-sm-3">Nome</dt>
+        <dd class="col-sm-9">@Model.Smartphone.Nome</dd>
+        <dt class="col-sm-3">Marca</dt>
+        <dd class="col-sm-9">@Model.Smartphone.Marca</dd>
+        <dt class="col-sm-3">Sistema Operativo</dt>
+        <dd class="col-sm-9">@Model.Smartphone.Sistema</dd>
+        <dt class="col-sm-3">Armazenamento em GB</dt>
+        <dd class="col-sm-9">@Model.Smartphone.Armazenamento</dd>
+        <dt class="col-sm-3">Cor</dt>
+        <dd class="col-sm-9">@Model.Smartphone.Cor</dd>
+        <dt class="col-sm-3">Stock</dt>
+        <dd class="col-sm-9">@Model.Smartphone.Stock</dd>
+        <dt class="col-sm-3">Preço Compra</dt>
+        <dd class="col-sm-9">@Model.Smartphone.PreçoCompra.ToString("C")</dd>
+        <dt class="col-sm-3">Preço Venda</dt>
+        <dd class="col-sm-9">@Model.Smartphone.PreçoVenda.ToString("C")</dd>
+    </dl>
+    <form method="post">
+        <button type="submit" class="btn btn-danger">Eliminar</button>
+        <a asp-page="Index" class="btn btn-secondary ms-2">Cancelar</a>
+    </form>
+</div>

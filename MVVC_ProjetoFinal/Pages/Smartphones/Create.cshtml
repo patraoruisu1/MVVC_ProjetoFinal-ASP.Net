@@ -1,0 +1,70 @@
+﻿@page
+@model MVVC_ProjetoFinal.Pages.Smartphones.CreateModel
+@{
+    ViewData["Title"] = "Adicionar um Smartphone";
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="~/css/site.css" />
+
+<div class="card-body">
+    <div class="card-header">
+        <h3>@ViewData["Title"]</h3>
+    </div>
+</div>
+
+<div class="container mt-4">
+    <h2 class="mb-4">Adicionar Smartphone</h2>
+    <form method="post">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="Smartphone.Nome" class="form-label"></label>
+                <input asp-for="Smartphone.Nome" class="form-control" />
+                <span asp-validation-for="Smartphone.Nome" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Smartphone.Marca" class="form-label"></label>
+                <input asp-for="Smartphone.Marca" class="form-control" />
+                <span asp-validation-for="Smartphone.Marca" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Smartphone.Sistema" class="form-label"></label>
+                <input asp-for="Smartphone.Sistema" class="form-control" />
+                <span asp-validation-for="Smartphone.Sistema" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Smartphone.Armazenamento" class="form-label"></label>
+                <input asp-for="Smartphone.Armazenamento" class="form-control" />
+                <span asp-validation-for="Smartphone.Armazenamento" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Smartphone.Cor" class="form-label"></label>
+                <input asp-for="Smartphone.Cor" class="form-control" />
+                <span asp-validation-for="Smartphone.Cor" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="Smartphone.Stock" class="form-label"></label>
+                <input asp-for="Smartphone.Stock" class="form-control" />
+                <span asp-validation-for="Smartphone.Stock" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="Smartphone.PreçoCompra" class="form-label"></label>
+                <input asp-for="Smartphone.PreçoCompra" class="form-control" />
+                <span asp-validation-for="Smartphone.PreçoCompra" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="Smartphone.PreçoVenda" class="form-label"></label>
+                <input asp-for="Smartphone.PreçoVenda" class="form-control" />
+                <span asp-validation-for="Smartphone.PreçoVenda" class="text-danger"></span>
+            </div>
+        </div>
+        <button type="submit" class="btn btn-success">Criar</button>
+        <a asp-page="Index" class="btn btn-secondary">Voltar</a>
+    </form>
+</div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+
